@@ -3,7 +3,7 @@ include: **/*.fusion
 
 prototype(Neos.Neos:Page) {
     body {
-        javascripts.countUp = Neos.Fusion:Array {
+        javascripts.countUp = Neos.Fusion:Join {
             lib = Neos.Fusion:Tag {
                 tagName = 'script'
                 attributes {

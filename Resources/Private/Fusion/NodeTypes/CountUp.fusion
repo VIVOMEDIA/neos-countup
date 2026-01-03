@@ -1,6 +1,6 @@
 prototype(VIVOMEDIA.CountUp:CountUp) < prototype(Neos.Neos:ContentComponent) {
 
-	class = Neos.Fusion:RawArray {
+	class = Neos.Fusion:DataStructure {
 		countup-nodetype = 'countup-nodetype'
 	}
 
