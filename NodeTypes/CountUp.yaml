@@ -56,8 +56,6 @@
         label: i18n
         inspector:
           group: animation
-
-
     prefix:
       type: string
       defaultValue: ''

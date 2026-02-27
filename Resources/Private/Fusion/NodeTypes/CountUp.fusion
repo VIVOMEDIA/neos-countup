@@ -10,9 +10,9 @@ prototype(VIVOMEDIA.CountUp:CountUp) < prototype(Neos.Neos:ContentComponent) {
 				start={q(node).property('start') ? q(node).property('start') : 0}
 				end={q(node).property('end') ? q(node).property('end') : 0}
 				duration={q(node).property('duration')}
-				prefix={q(node).property('prefix')}
-				suffix={q(node).property('suffix')}
-				separator={q(node).property('separator')}
+				prefix={q(node).property('prefix') || ""}
+				suffix={q(node).property('suffix') || ""}
+				separator={q(node).property('separator') || ""}
 				decimal={q(node).property('decimal')}
 				decimalPlaces={q(node).property('decimalPlaces')}
 			/>
