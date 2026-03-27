@@ -1,7 +1,7 @@
 'VIVOMEDIA.CountUp:CountUp':
   superTypes:
     'Neos.Neos:Content': true
-    'Neos.NodeTypes:TextMixin': true
+    'Neos.NodeTypes.BaseMixins:TextMixin': true
 
   ui:
     icon: fas fa-sort-numeric-down
